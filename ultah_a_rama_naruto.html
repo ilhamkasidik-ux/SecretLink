@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171018">
+<title>Happy 26th Birthday, A Rama!</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+:root{--orange:#ff7a18;--gold:#ffd166;--ink:#171018}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 35%,#51230f 0%,#24131a 48%,#100e17 100%);color:#fff;font-family:Poppins, sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(90deg,rgba(10,8,14,.8),rgba(10,8,14,.35),rgba(10,8,14,.8));z-index:-1}
+.fox{position:fixed;inset:0;display:grid;place-items:center;z-index:-2;opacity:.25;pointer-events:none}
+.fox svg{width:min(1100px,130vw);height:auto;filter:drop-shadow(0 0 28px #ff6b00)}
+.sparks{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:-1}
+.spark{position:absolute;width:4px;height:4px;border-radius:50%;background:#ffb347;box-shadow:0 0 12px 3px #ff6b00;animation:float 7s linear infinite}
+@keyframes float{from{transform:translateY(105vh) scale(.5);opacity:0}15%{opacity:1}to{transform:translateY(-10vh) scale(1.3);opacity:0}}
+main{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:34px 18px}
+.card{width:min(760px,100%);padding:clamp(26px,6vw,58px);text-align:center;border:1px solid rgba(255,180,90,.38);border-radius:28px;background:linear-gradient(145deg,rgba(30,19,23,.88),rgba(15,13,22,.82));box-shadow:0 20px 80px #0009, inset 0 0 35px #ff74151a;backdrop-filter:blur(7px);position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:9px;border:1px solid rgba(255,209,102,.18);border-radius:20px;pointer-events:none}
+.headband{display:inline-flex;align-items:center;gap:9px;border:1px solid #ff9a3c88;border-radius:999px;padding:8px 15px;color:#ffd7a3;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+h1{font-family:'Permanent Marker',cursive;font-size:clamp(42px,9vw,76px);line-height:1.08;margin:22px 0 8px;color:#ff9a3c;text-shadow:0 0 22px #ff6b0066,3px 4px #63240e}
+h2{font-size:clamp(17px,3vw,23px);font-weight:500;color:#ffe3bd;margin:0 0 26px}
+.number{font-family:'Permanent Marker',cursive;font-size:clamp(65px,15vw,112px);line-height:1;color:#ffd166;text-shadow:0 0 25px #ff8c00aa;margin:5px 0 20px}
+.message{max-width:570px;margin:0 auto;color:#f6e9df;font-size:15px;line-height:1.9}
+.message strong{color:#ffc078}
+.naruto{margin:26px auto 0;max-width:560px;padding:18px 20px;border-left:3px solid var(--orange);background:#ff8c0012;border-radius:0 14px 14px 0;text-align:left;color:#ffe7d0;font-size:14px;line-height:1.8}
+.naruto b{color:#ffad5c}
+button{margin-top:28px;border:0;border-radius:999px;padding:14px 25px;background:linear-gradient(100deg,#ff7415,#ffb13b);color:#24120b;font-weight:800;font-family:Poppins;letter-spacing:.3px;cursor:pointer;box-shadow:0 8px 25px #ff741544;transition:.2s}
+button:hover{transform:translateY(-3px);box-shadow:0 12px 32px #ff741577}
+.secret{max-height:0;overflow:hidden;transition:max-height .8s ease,opacity .5s ease;opacity:0;color:#ffd9ad;font-size:14px;line-height:1.8}
+.secret.show{max-height:180px;opacity:1;margin-top:20px}
+.signature{margin-top:30px;color:#cbb8ae;font-size:12px;letter-spacing:1px}
+.signature span{display:block;color:#ffb05e;font-size:17px;font-weight:700;letter-spacing:0;margin-top:5px}
+.kunai{color:#ff9a3c;margin:0 7px}
+@media(max-width:480px){.card{border-radius:22px}.message{font-size:14px}.naruto{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="fox" aria-hidden="true">
+<svg viewBox="0 0 1000 650" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="fur" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffcf72"/><stop offset=".48" stop-color="#ff7418"/><stop offset="1" stop-color="#a52b0b"/></linearGradient></defs>
+<!-- Nine sweeping tails -->
+<g fill="none" stroke="url(#fur)" stroke-width="43" stroke-linecap="round">
+<path d="M500 430 C360 300 180 300 75 80"/>
+<path d="M500 430 C370 270 270 190 235 25"/>
+<path d="M500 430 C430 250 400 150 405 20"/>
+<path d="M500 430 C500 245 520 130 585 20"/>
+<path d="M500 430 C570 270 675 175 775 40"/>
+<path d="M500 430 C630 315 780 260 930 125"/>
+<path d="M500 430 C640 390 815 390 970 310"/>
+<path d="M500 430 C625 470 760 535 885 625"/>
+<path d="M500 430 C420 480 260 555 100 620"/>
+</g>
+<!-- Fox body and head -->
+<path fill="url(#fur)" d="M335 440 Q270 390 295 310 Q315 245 385 245 L430 175 L475 230 L525 230 L570 175 L615 250 Q690 280 690 360 Q690 435 610 475 L570 545 L500 500 L430 545 L390 475Z"/>
+<path fill="#32131a" d="M375 330 Q420 290 465 330 Q420 360 375 330Z M535 330 Q580 290 625 330 Q580 360 535 330Z"/>
+<path fill="#ffe0a0" d="M480 385 Q500 370 520 385 L500 405Z"/>
+<path d="M500 405 L500 438 M500 438 Q475 458 455 443 M500 438 Q525 458 545 443" stroke="#4a1a13" stroke-width="8" fill="none" stroke-linecap="round"/>
+</svg>
+</div>
+<div class="sparks" id="sparks"></div>
+<main>
+<section class="card">
+<div class="headband">✦ Hidden Leaf Village · Special Day ✦</div>
+<h1>Happy Birthday!</h1>
+<h2>Untuk A Rama, dari adikmu satu-satunya</h2>
+<div class="number">26</div>
+<p class="message">
+<strong>Selamat ulang tahun yang ke-26, A Rama!</strong><br>
+Semoga di usia yang baru ini, semua urusan dimudahkan, rezeki makin lancar, kesehatan selalu terjaga, dan satu per satu impian bisa tercapai. Tetap jadi orang hebat yang kuat menghadapi apa pun, bahkan saat perjalanan terasa berat.
+</p>
+<div class="naruto">
+<b>Pesan dari Naruto:</b><br>
+“Yo, A Rama! Selamat ulang tahun! Jangan pernah menyerah mengejar impianmu, dattebayo! Teruslah melangkah dengan percaya diri. Ingat, kekuatan terbesar bukan cuma seberapa kuat kamu berdiri sendiri, tapi juga orang-orang yang selalu mendukungmu. Semoga tahun ini jadi petualangan terbaikmu!”
+</div>
+<button id="gift">Buka pesan rahasia 🍥</button>
+<div class="secret" id="secret">
+Pokoknya, jangan lupa bahagia dan jangan terlalu sering bikin adikmu khawatir, ya! Semoga panjang umur, sehat selalu, dan makin sukses. Dari adikmu yang paling beruntung punya kakak sepertimu. 🧡
+</div>
+<div class="signature">WITH CHAKRA, RESPECT & LOTS OF LOVE <span>— Adikmu satu-satunya ♡</span></div>
+</section>
+</main>
+<script>
+const holder=document.getElementById('sparks');
+for(let i=0;i<34;i++){const s=document.createElement('i');s.className='spark';s.style.left=Math.random()*100+'%';s.style.animationDelay=(Math.random()*7)+'s';s.style.animationDuration=(5+Math.random()*6)+'s';s.style.opacity=Math.random();holder.appendChild(s)}
+document.getElementById('gift').addEventListener('click',()=>{document.getElementById('secret').classList.toggle('show');document.getElementById('gift').textContent=document.getElementById('secret').classList.contains('show')?'Tutup pesan rahasia ✨':'Buka pesan rahasia 🍥'});
+</script>
+</body>
+</html>
